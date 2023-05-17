@@ -3,7 +3,7 @@
 ## Design Resources
 
 ### Product Notes
-* [UX Notes]()
+* [UX Notes](https://github.com/cns-iu/xmacroscope/wiki/UX-Notes)
 * [User Stories]()
 
 ### Figma Design Files
