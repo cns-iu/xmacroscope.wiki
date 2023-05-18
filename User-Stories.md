@@ -1,5 +1,8 @@
 # User Stories
 
+## Website Responsiveness
+* As a user, I want a website to be responsive, so I can successfully access it from all of my devices.
+
 ## Navigation Bar
 * As a user, I want a sticky navigation bar, so that I can navigate a website with ease.
 
