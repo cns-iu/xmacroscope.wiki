@@ -13,7 +13,7 @@ UX/UI design notes for the development team.
 ### Website Responsiveness
 * This website must be responsive to all different breakpoints and respond appropriately as users resize browser windows.
 * Five different breakpoints have been mocked up in the Figma design file.
-* Use [GitHub's Primer Breakpoints](https://primer.style/css/support/breakpoints) for responsive layouts.
+* Use [GitHub's Primer Breakpoints](https://primer.style/css/support/breakpoints) as a guide for responsive layouts.
 
 ### Open in New Tab Behavior
 Any external website needs to open in a new tab:
