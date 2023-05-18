@@ -1,6 +1,6 @@
 # User Experience Notes
 
-UX/UI design notes for the development team.
+UX/UI design notes for the development team. Our goal is to build the production site as close to the Figma design file as possible. Please use Figma's Inspect feature to analyze the file thoroughly so we can achieve this goal.
 
 ## Pages
 * Home
