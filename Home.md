@@ -7,7 +7,7 @@
 
 ### Product Notes
 * [UX Notes](https://github.com/cns-iu/xmacroscope/wiki/UX-Notes)
-* [User Stories]()
+* [User Stories](https://github.com/cns-iu/xmacroscope/wiki/User-Stories)
 
 ### Figma Design Files
 * [xMacroscope Design Components](https://www.figma.com/file/Nr7p41ABI8ZQ1q822PEzrw/xMacroscope?type=design&node-id=138-108&t=RZWO6I6dcz3v6dyF-4)
