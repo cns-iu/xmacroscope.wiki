@@ -26,9 +26,6 @@ Any external website needs to open in a new tab:
 ### Download Resource Files
 * Clicking any of the download buttons on the resources page will download the PDF file.
 
-### Hover states
-* In-text links underline on hover
-* Navigation bar and buttons both have hover states
-* Navigation bar also has a selected state to indicate where the user is within the website
+### Button states & Interactions
 
-![image](https://github.com/cns-iu/xmacroscope/assets/97060856/88b2b4eb-70ce-4aa6-82d5-b9b992023f04)
+![image](https://github.com/cns-iu/xmacroscope/assets/97060856/b04a61a7-c016-4dbf-9e2b-5fd98b0113f5)
